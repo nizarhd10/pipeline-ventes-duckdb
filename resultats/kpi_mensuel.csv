@@ -1,0 +1,61 @@
+mois,nom_mois,region,chiffre_affaires,nb_tickets,panier_moyen
+1,Janvier,Auvergne-Rhône-Alpes,98695.87,3485,28.32
+1,Janvier,Nouvelle-Aquitaine,231114.93,8139,28.4
+1,Janvier,Occitanie,547848.87,19159,28.59
+1,Janvier,Provence-Alpes-Côte d'Azur,128542.37,4559,28.2
+1,Janvier,Île-de-France,223321.84,7894,28.29
+2,Février,Auvergne-Rhône-Alpes,86385.06,3070,28.14
+2,Février,Nouvelle-Aquitaine,206836.64,7333,28.21
+2,Février,Occitanie,487931.09,17121,28.5
+2,Février,Provence-Alpes-Côte d'Azur,115828.08,4047,28.62
+2,Février,Île-de-France,205174.51,7348,27.92
+3,Mars,Auvergne-Rhône-Alpes,117325.32,4189,28.01
+3,Mars,Nouvelle-Aquitaine,270470.18,9642,28.05
+3,Mars,Occitanie,620278.70,22178,27.97
+3,Mars,Provence-Alpes-Côte d'Azur,146945.80,5252,27.98
+3,Mars,Île-de-France,262701.16,9211,28.52
+4,Avril,Auvergne-Rhône-Alpes,109228.06,3939,27.73
+4,Avril,Nouvelle-Aquitaine,266973.95,9377,28.47
+4,Avril,Occitanie,607864.98,21415,28.39
+4,Avril,Provence-Alpes-Côte d'Azur,145469.32,5170,28.14
+4,Avril,Île-de-France,257690.11,9027,28.55
+5,Mai,Auvergne-Rhône-Alpes,119170.02,4219,28.25
+5,Mai,Nouvelle-Aquitaine,274355.84,9787,28.03
+5,Mai,Occitanie,644839.92,22635,28.49
+5,Mai,Provence-Alpes-Côte d'Azur,150714.76,5366,28.09
+5,Mai,Île-de-France,275782.54,9710,28.4
+6,Juin,Auvergne-Rhône-Alpes,110452.68,3929,28.11
+6,Juin,Nouvelle-Aquitaine,258174.25,9126,28.29
+6,Juin,Occitanie,593893.36,21244,27.96
+6,Juin,Provence-Alpes-Côte d'Azur,141962.21,5039,28.17
+6,Juin,Île-de-France,251982.01,8961,28.12
+7,Juillet,Auvergne-Rhône-Alpes,113934.52,4064,28.04
+7,Juillet,Nouvelle-Aquitaine,271347.18,9631,28.17
+7,Juillet,Occitanie,624499.94,22269,28.04
+7,Juillet,Provence-Alpes-Côte d'Azur,147961.81,5269,28.08
+7,Juillet,Île-de-France,266634.51,9425,28.29
+8,Août,Auvergne-Rhône-Alpes,114932.09,4069,28.25
+8,Août,Nouvelle-Aquitaine,274308.59,9535,28.77
+8,Août,Occitanie,635849.87,22561,28.18
+8,Août,Provence-Alpes-Côte d'Azur,147672.44,5256,28.1
+8,Août,Île-de-France,261320.12,9326,28.02
+9,Septembre,Auvergne-Rhône-Alpes,112201.59,3916,28.65
+9,Septembre,Nouvelle-Aquitaine,261928.15,9308,28.14
+9,Septembre,Occitanie,613038.32,21541,28.46
+9,Septembre,Provence-Alpes-Côte d'Azur,146491.15,5147,28.46
+9,Septembre,Île-de-France,253881.41,9062,28.02
+10,Octobre,Auvergne-Rhône-Alpes,112099.10,4024,27.86
+10,Octobre,Nouvelle-Aquitaine,265887.63,9513,27.95
+10,Octobre,Occitanie,631026.56,22550,27.98
+10,Octobre,Provence-Alpes-Côte d'Azur,145635.84,5273,27.62
+10,Octobre,Île-de-France,258813.66,9291,27.86
+11,Novembre,Auvergne-Rhône-Alpes,110147.90,3896,28.27
+11,Novembre,Nouvelle-Aquitaine,260346.63,9272,28.08
+11,Novembre,Occitanie,591332.40,21134,27.98
+11,Novembre,Provence-Alpes-Côte d'Azur,146701.85,5152,28.47
+11,Novembre,Île-de-France,254188.50,9137,27.82
+12,Décembre,Auvergne-Rhône-Alpes,161610.13,5641,28.65
+12,Décembre,Nouvelle-Aquitaine,369994.28,13034,28.39
+12,Décembre,Occitanie,841645.79,29641,28.39
+12,Décembre,Provence-Alpes-Côte d'Azur,203605.43,7155,28.46
+12,Décembre,Île-de-France,350628.35,12296,28.52
